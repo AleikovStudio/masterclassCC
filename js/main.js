@@ -1,6 +1,6 @@
 /**
  * Chase AI — Main interactions
- * Nav · Mobile menu · Typewriter · Scroll reveal · Custom cursor · Stats counter · Form
+ * Nav · Mobile menu · Scroll reveal · Custom cursor · Form
  */
 (function () {
   'use strict';
@@ -100,26 +100,6 @@
     }
   });
 
-  // ── TYPEWRITER ───────────────────────────────────────────────
-  var words     = ['Automates.', 'Connects.', 'Scales.', 'Leads.'];
-  var wordIndex = 0;
-  var typeEl    = document.getElementById('typewriter-word');
-
-  function cycleWord() {
-    if (!typeEl) return;
-
-    // Fade out
-    typeEl.classList.add('fading');
-
-    setTimeout(function () {
-      wordIndex = (wordIndex + 1) % words.length;
-      typeEl.textContent = words[wordIndex];
-      typeEl.classList.remove('fading');
-    }, 300);
-  }
-
-  setInterval(cycleWord, 2600);
-
   // ── SCROLL REVEAL ────────────────────────────────────────────
   var revealEls = document.querySelectorAll('.reveal');
 
@@ -149,45 +129,6 @@
     revealEls.forEach(function (el) {
       el.classList.add('visible');
     });
-  }
-
-  // ── STATS COUNTER ANIMATION ──────────────────────────────────
-  var statNums = document.querySelectorAll('.stat-num[data-target]');
-
-  function animateCount(el) {
-    var target = parseInt(el.getAttribute('data-target'), 10);
-    var duration = 1200;
-    var start = null;
-
-    function easeOut(t) {
-      return 1 - Math.pow(1 - t, 3);
-    }
-
-    function step(timestamp) {
-      if (!start) start = timestamp;
-      var progress = Math.min((timestamp - start) / duration, 1);
-      el.textContent = Math.round(easeOut(progress) * target);
-      if (progress < 1) {
-        requestAnimationFrame(step);
-      } else {
-        el.textContent = target;
-      }
-    }
-
-    requestAnimationFrame(step);
-  }
-
-  if ('IntersectionObserver' in window && statNums.length) {
-    var statsObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          animateCount(entry.target);
-          statsObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
-
-    statNums.forEach(function (el) { statsObserver.observe(el); });
   }
 
   // ── CONTACT FORM ─────────────────────────────────────────────
@@ -237,24 +178,48 @@
 
       if (!valid) return;
 
-      // Success state
       var submitBtn = form.querySelector('.btn-submit');
       submitBtn.disabled = true;
       submitBtn.textContent = 'Sending…';
 
-      setTimeout(function () {
-        form.style.opacity = '0';
-        form.style.transition = 'opacity 0.3s ease';
+      // ── POST to Supabase Edge Function ──────────────────────────────────
+      // Replace <YOUR-PROJECT-REF> with your Supabase project reference ID
+      var EDGE_URL = 'https://<YOUR-PROJECT-REF>.supabase.co/functions/v1/contact';
 
-        setTimeout(function () {
-          form.style.display = 'none';
-          successEl.style.display = 'block';
-
-          setTimeout(function () {
-            successEl.classList.add('visible', 'shown');
-          }, 20);
-        }, 300);
-      }, 600);
+      fetch(EDGE_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name:    nameInput.value.trim(),
+          email:   emailInput.value.trim(),
+          message: messageInput.value.trim(),
+        }),
+      })
+        .then(function (res) { return res.json(); })
+        .then(function (data) {
+          if (data.success) {
+            form.style.opacity = '0';
+            form.style.transition = 'opacity 0.3s ease';
+            setTimeout(function () {
+              form.style.display = 'none';
+              successEl.style.display = 'block';
+              setTimeout(function () {
+                successEl.classList.add('visible', 'shown');
+              }, 20);
+            }, 300);
+          } else {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send It →';
+            nameError.textContent = data.error || 'Something went wrong. Please try again.';
+            nameError.classList.add('visible');
+          }
+        })
+        .catch(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send It →';
+          nameError.textContent = 'Network error — please check your connection and try again.';
+          nameError.classList.add('visible');
+        });
     });
 
     // Clear individual field errors on input

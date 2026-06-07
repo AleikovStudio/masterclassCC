@@ -41,13 +41,13 @@
 
   <!-- ======= HERO ======= -->
   <section id="hero">
-    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-fade-bottom" aria-hidden="true"></div>
 
     <div class="hero-content">
-      <p class="hero-label">AI AGENCY</p>
+      <p class="hero-label">AI AGENCY — EST. 2024</p>
       <h1 class="hero-headline">
-        We Build AI<br>That <span id="typewriter-word">Automates.</span>
+        We Build AI<br>That <span class="hl-accent">Works.</span>
       </h1>
       <p class="hero-sub">
         Chase AI helps growing companies automate operations, deploy intelligent agents,
@@ -65,37 +65,48 @@
     </div>
   </section>
 
-  <!-- ======= STATS BAR ======= -->
-  <div class="stats-bar">
-    <div class="container">
-      <div class="stats-inner">
-        <div class="stat">
-          <div class="stat-num-group">
-            <span class="stat-num" data-target="50">0</span><span class="stat-suffix">+</span>
-          </div>
-          <span class="stat-label">Workflows Automated</span>
-        </div>
-        <div class="stat-divider" aria-hidden="true"></div>
-        <div class="stat">
-          <div class="stat-num-group">
-            <span class="stat-num" data-target="3">0</span><span class="stat-suffix">×</span>
-          </div>
-          <span class="stat-label">Average Efficiency Gain</span>
-        </div>
-        <div class="stat-divider" aria-hidden="true"></div>
-        <div class="stat">
-          <div class="stat-num-group">
-            <span class="stat-num" data-target="24">0</span><span class="stat-suffix">h</span>
-          </div>
-          <span class="stat-label">Response Guarantee</span>
-        </div>
-        <div class="stat-divider" aria-hidden="true"></div>
-        <div class="stat">
-          <div class="stat-num-group">
-            <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
-          </div>
-          <span class="stat-label">Built to Last</span>
-        </div>
+  <!-- ======= MARQUEE ======= -->
+  <div class="marquee-bar" aria-label="Technologies we work with">
+    <div class="marquee-inner">
+      <div class="marquee-track">
+        <span>Make.com</span><span class="mdot">·</span>
+        <span>n8n</span><span class="mdot">·</span>
+        <span>OpenAI</span><span class="mdot">·</span>
+        <span>Anthropic</span><span class="mdot">·</span>
+        <span>LangChain</span><span class="mdot">·</span>
+        <span>Zapier</span><span class="mdot">·</span>
+        <span>GPT-4o</span><span class="mdot">·</span>
+        <span>Claude</span><span class="mdot">·</span>
+        <span>Pinecone</span><span class="mdot">·</span>
+        <span>Supabase</span><span class="mdot">·</span>
+        <span>Airtable</span><span class="mdot">·</span>
+        <span>Notion</span><span class="mdot">·</span>
+        <span>Slack</span><span class="mdot">·</span>
+        <span>HubSpot</span><span class="mdot">·</span>
+        <span>Salesforce</span><span class="mdot">·</span>
+        <span>Retool</span><span class="mdot">·</span>
+        <span>Voiceflow</span><span class="mdot">·</span>
+        <span>Flowise</span>
+      </div>
+      <div class="marquee-track" aria-hidden="true">
+        <span>Make.com</span><span class="mdot">·</span>
+        <span>n8n</span><span class="mdot">·</span>
+        <span>OpenAI</span><span class="mdot">·</span>
+        <span>Anthropic</span><span class="mdot">·</span>
+        <span>LangChain</span><span class="mdot">·</span>
+        <span>Zapier</span><span class="mdot">·</span>
+        <span>GPT-4o</span><span class="mdot">·</span>
+        <span>Claude</span><span class="mdot">·</span>
+        <span>Pinecone</span><span class="mdot">·</span>
+        <span>Supabase</span><span class="mdot">·</span>
+        <span>Airtable</span><span class="mdot">·</span>
+        <span>Notion</span><span class="mdot">·</span>
+        <span>Slack</span><span class="mdot">·</span>
+        <span>HubSpot</span><span class="mdot">·</span>
+        <span>Salesforce</span><span class="mdot">·</span>
+        <span>Retool</span><span class="mdot">·</span>
+        <span>Voiceflow</span><span class="mdot">·</span>
+        <span>Flowise</span>
       </div>
     </div>
   </div>
@@ -105,34 +116,42 @@
     <div class="container">
       <p class="section-label reveal">WHAT WE OFFER</p>
       <h2 class="section-heading reveal">Four Ways We<br>Move You Forward</h2>
-      <div class="services-grid">
+      <div class="services-list">
 
-        <article class="service-card reveal">
-          <div class="service-num">01</div>
-          <h3>AI Automation<br>&amp; Workflows</h3>
-          <p>Replace manual processes with intelligent, self-running systems that work around the clock.</p>
-          <span class="card-arrow" aria-hidden="true">→</span>
+        <article class="service-row reveal">
+          <div class="service-row-num">01</div>
+          <div class="service-row-body">
+            <h3>AI Automation &amp; Workflows</h3>
+            <p>Replace manual processes with intelligent, self-running systems that work around the clock.</p>
+          </div>
+          <span class="row-arrow" aria-hidden="true">↗</span>
         </article>
 
-        <article class="service-card reveal">
-          <div class="service-num">02</div>
-          <h3>AI Chatbots<br>&amp; Agents</h3>
-          <p>Custom agents for customer service, sales, and internal ops — trained on your business.</p>
-          <span class="card-arrow" aria-hidden="true">→</span>
+        <article class="service-row reveal">
+          <div class="service-row-num">02</div>
+          <div class="service-row-body">
+            <h3>AI Chatbots &amp; Agents</h3>
+            <p>Custom agents for customer service, sales, and internal ops — trained on your business.</p>
+          </div>
+          <span class="row-arrow" aria-hidden="true">↗</span>
         </article>
 
-        <article class="service-card reveal">
-          <div class="service-num">03</div>
-          <h3>AI Strategy<br>&amp; Consulting</h3>
-          <p>Identify where AI moves the needle — then build a roadmap to get there fast.</p>
-          <span class="card-arrow" aria-hidden="true">→</span>
+        <article class="service-row reveal">
+          <div class="service-row-num">03</div>
+          <div class="service-row-body">
+            <h3>AI Strategy &amp; Consulting</h3>
+            <p>Identify where AI moves the needle — then build a roadmap to get there fast.</p>
+          </div>
+          <span class="row-arrow" aria-hidden="true">↗</span>
         </article>
 
-        <article class="service-card reveal">
-          <div class="service-num">04</div>
-          <h3>AI-Powered<br>Software</h3>
-          <p>Full product development with AI as the core, not an afterthought or bolt-on.</p>
-          <span class="card-arrow" aria-hidden="true">→</span>
+        <article class="service-row reveal">
+          <div class="service-row-num">04</div>
+          <div class="service-row-body">
+            <h3>AI-Powered Software</h3>
+            <p>Full product development with AI as the core, not an afterthought or bolt-on.</p>
+          </div>
+          <span class="row-arrow" aria-hidden="true">↗</span>
         </article>
 
       </div>
@@ -254,7 +273,6 @@
     </div>
   </footer>
 
-  <script src="js/particles.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
