@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chase AI — Intelligent Systems for Growing Companies</title>
+  <meta name="description" content="Chase AI builds AI automation, agents, and software for mid-market companies. From strategy to deployment, we help you move faster with intelligence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Grain texture overlay -->
+  <div class="grain" aria-hidden="true"></div>
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ======= NAV ======= -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">Chase<span>AI</span></a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn-nav">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#services">Services</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="mobile-cta">Get Started →</a>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section id="hero">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-fade-bottom" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-label">AI AGENCY</p>
+      <h1 class="hero-headline">
+        We Build AI<br>That <span id="typewriter-word">Automates.</span>
+      </h1>
+      <p class="hero-sub">
+        Chase AI helps growing companies automate operations, deploy intelligent agents,
+        and build AI-powered products — fast.
+      </p>
+      <div class="hero-cta">
+        <a href="#services" class="btn-primary">See Our Services</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======= STATS BAR ======= -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-inner">
+        <div class="stat">
+          <div class="stat-num-group">
+            <span class="stat-num" data-target="50">0</span><span class="stat-suffix">+</span>
+          </div>
+          <span class="stat-label">Workflows Automated</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <div class="stat-num-group">
+            <span class="stat-num" data-target="3">0</span><span class="stat-suffix">×</span>
+          </div>
+          <span class="stat-label">Average Efficiency Gain</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <div class="stat-num-group">
+            <span class="stat-num" data-target="24">0</span><span class="stat-suffix">h</span>
+          </div>
+          <span class="stat-label">Response Guarantee</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <div class="stat-num-group">
+            <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+          </div>
+          <span class="stat-label">Built to Last</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= SERVICES ======= -->
+  <section id="services">
+    <div class="container">
+      <p class="section-label reveal">WHAT WE OFFER</p>
+      <h2 class="section-heading reveal">Four Ways We<br>Move You Forward</h2>
+      <div class="services-grid">
+
+        <article class="service-card reveal">
+          <div class="service-num">01</div>
+          <h3>AI Automation<br>&amp; Workflows</h3>
+          <p>Replace manual processes with intelligent, self-running systems that work around the clock.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-num">02</div>
+          <h3>AI Chatbots<br>&amp; Agents</h3>
+          <p>Custom agents for customer service, sales, and internal ops — trained on your business.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-num">03</div>
+          <h3>AI Strategy<br>&amp; Consulting</h3>
+          <p>Identify where AI moves the needle — then build a roadmap to get there fast.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-num">04</div>
+          <h3>AI-Powered<br>Software</h3>
+          <p>Full product development with AI as the core, not an afterthought or bolt-on.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PHILOSOPHY ======= -->
+  <section id="philosophy">
+    <div class="container">
+      <p class="section-label reveal">OUR PHILOSOPHY</p>
+      <blockquote class="philosophy-quote reveal">
+        "We don't believe in AI for its own sake.<br>We believe in what it makes possible."
+      </blockquote>
+      <div class="pillars">
+
+        <div class="pillar reveal">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="17" stroke="#BEFF00" stroke-width="1.5"/>
+              <circle cx="20" cy="20" r="9" stroke="#BEFF00" stroke-width="1.5"/>
+              <circle cx="20" cy="20" r="2.5" fill="#BEFF00"/>
+              <line x1="20" y1="2" x2="20" y2="9" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="20" y1="31" x2="20" y2="38" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="2" y1="20" x2="9" y2="20" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="31" y1="20" x2="38" y2="20" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Precision over hype</h3>
+          <p>We solve real problems, not impressive demos.</p>
+        </div>
+
+        <div class="pillar reveal">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="24,3 11,21 20,21 16,37 29,19 20,19 24,3" stroke="#BEFF00" stroke-width="1.5" stroke-linejoin="round" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Speed without shortcuts</h3>
+          <p>Move fast and build it right the first time.</p>
+        </div>
+
+        <div class="pillar reveal">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 14 C8 14 12 10 20 10 C28 10 32 14 32 14" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M6 20 L14 14 L20 18 L26 14 L34 20" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10 26 L10 32 L30 32 L30 26" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="20" y1="18" x2="20" y2="32" stroke="#BEFF00" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Partnership, not delivery</h3>
+          <p>We're invested in your outcomes, not just your invoice.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+
+        <div class="contact-text">
+          <p class="section-label reveal">GET IN TOUCH</p>
+          <h2 class="contact-heading reveal">Ready to Chase<br>the Future?</h2>
+          <p class="contact-sub reveal">
+            Tell us what you're working on.<br>We'll reply within 24 hours.
+          </p>
+          <a href="mailto:hello@chaseai.co" class="contact-email reveal">hello@chaseai.co</a>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name">
+            <span class="field-error" id="name-error">Please enter your name</span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@company.com" autocomplete="email">
+            <span class="field-error" id="email-error">Please enter a valid email</span>
+          </div>
+          <div class="form-group">
+            <label for="message">What are you looking to build?</label>
+            <textarea id="message" name="message" placeholder="Tell us about your project..." rows="4"></textarea>
+            <span class="field-error" id="message-error">Please tell us about your project</span>
+          </div>
+          <button type="submit" class="btn-submit">Send It →</button>
+          <p class="form-success" id="form-success" role="alert" aria-live="polite">
+            ✓ &nbsp;Message sent! We'll be in touch within 24 hours.
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-copy">© 2026 Chase AI. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Chase AI on LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Chase AI on X / Twitter">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+              <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
